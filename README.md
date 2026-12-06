@@ -7,6 +7,11 @@
 The views expressed in this text are those of the author.
 They will seem overconfident to you, and it's normal to be suspicious of that.
 But don't immediately dismiss them because of that, but check them out with a grain of salt.
+
+Stavovi iskazani u ovom tekstu su stavovi autora.
+Izgledaće vam preterano samouvereni, i normalno je da na to gledate sa nepoverenjem.
+Ali, nemojte ih odmah odbaciti zbog toga, već ih proverite sa nepoverenjem.
+
 ---
 
 ## Welcome
