@@ -9,14 +9,14 @@ They will seem overconfident to you, and it's normal to be suspicious of that.
 But don't immediately dismiss them because of that, but check them out with a grain of salt.
 Behind this self-confidence is not the intention to impress the reader, but it rests on the author's personal belief.
 The author would like most of all that his self-confidence causes the reader's need to challenge the arguments given/presented in this repository with arguments.
-Official physics is argued. But that's just the required level. It would be enough: to show that the elaboration/extrapolation of the arguments presented here cannot produce valid results.
+Official physics is an argumentative science. But that is only the required level of counter-argument to the arguments presented here. It would be enough: to show that the elaboration/extrapolation of the arguments presented here cannot produce valid results.
 
 Stavovi iskazani u ovom tekstu su stavovi autora.
 Izgledaće vam preterano samouvereni, i normalno je da na to gledate sa nepoverenjem.
 Ali, nemojte ih odmah odbaciti zbog toga, već ih proverite sa nepoverenjem.
 Iza te samouverenosti ne stoji namera da čitalac bude impresioniran, već ona počiva na autorovom ličnom uverenju.
 Autor bi najviše voleo da ta njegova samouverenost izazove potrebu čitaoca da argumentima ospori argumente date/predstavljene u ovom repozitorijumu.
-Zvanična fizika je argumentovana. Ali to je samo potreban nivo. Dovoljan bi bio: pokazati da razrada/ekstrapolacija ovde predstavljenih argumenata ne može da da validne rezultate.
+Zvanična fizika je argumentovana nauka. Ali to je samo potreban nivo protiv-argumentacije ovde predstavljenih argumenata. Dovoljan bi bio: pokazati da razrada/ekstrapolacija ovde predstavljenih argumenata ne može da da validne rezultate.
 
 ---
 
