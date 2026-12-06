@@ -4,6 +4,9 @@
 **Project Website:** [Foundations of Existence](https://github.io)  
 **License:** CC BY 4.0 International  
 
+The views expressed in this text are those of the author.
+They will seem overconfident to you, and it's normal to be suspicious of that.
+But don't immediately dismiss them because of that, but check them out with a grain of salt.
 ---
 
 ## Welcome
